@@ -23,5 +23,5 @@ def main():
         else:
             get_random_jokes()
 
-if__name__=="__main__":
+if __name__=="__main__":
     main()
